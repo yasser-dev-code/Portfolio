@@ -2,6 +2,39 @@
 
 window.PORTFOLIO_PROJECTS = [
   {
+    name: 'DocuMind',
+    repo: 'https://github.com/yasser-dev-code/DocuMind',
+    image: 'assets/images/projects/documind.png',
+    featured: true,
+    tags: ['Python', 'FastAPI', 'RAG', 'Ollama', 'FAISS'],
+    description: {
+      fr: 'Assistant documentaire local et multilingue qui analyse des PDF, TXT et DOCX, puis fournit des réponses sourcées, des résumés et une recherche sémantique par RAG.',
+      en: 'Local, multilingual document assistant that analyzes PDF, TXT, and DOCX files, then delivers sourced answers, summaries, and semantic search through RAG.'
+    }
+  },
+  {
+    name: 'DataPilot',
+    repo: 'https://github.com/yasser-dev-code/DataPilot',
+    image: 'assets/images/projects/datapilot.png',
+    featured: true,
+    tags: ['Python', 'Streamlit', 'Pandas', 'scikit-learn', 'Plotly'],
+    description: {
+      fr: 'Plateforme locale de business intelligence pour nettoyer et explorer des données, détecter les anomalies, entraîner des modèles prédictifs et générer des rapports.',
+      en: 'Local-first business intelligence platform for cleaning and exploring data, detecting anomalies, training predictive models, and generating reports.'
+    }
+  },
+  {
+    name: 'TalentAI',
+    repo: 'https://github.com/yasser-dev-code/TalentAI',
+    image: 'assets/images/projects/talentai.png',
+    featured: true,
+    tags: ['Python', 'Django', 'NLP', 'scikit-learn', 'Bootstrap 5'],
+    description: {
+      fr: 'Analyseur de CV bilingue et explicable avec extraction PDF locale, matching sémantique d’offres, recommandations, historique et exports PDF/CSV.',
+      en: 'Bilingual, explainable CV analyzer with local PDF extraction, semantic job matching, recommendations, analysis history, and PDF/CSV exports.'
+    }
+  },
+  {
     name: 'AgencyFlow',
     repo: 'https://github.com/yasser-dev-code/AgencyFlow',
     image: 'assets/images/projects/agencyflow.jpg',

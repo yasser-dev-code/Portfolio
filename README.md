@@ -12,8 +12,8 @@ A modern, bilingual developer portfolio created for **Yasser Oussahel**, a Full-
 - Dark theme by default with a polished light alternative
 - Language and theme preferences saved in `localStorage`
 - Responsive navigation with active-section highlighting and a mobile menu
-- Five verified public GitHub projects with local fallback data
-- Four real project screenshots sourced from their repositories
+- Eight verified public GitHub projects with local fallback data
+- Eight real project screenshots sourced from their repositories
 - Download link for the final ATS-optimized PDF CV
 - Professional profile photograph with an optimized display copy
 - Accessible semantic structure, keyboard focus states, and reduced-motion support
@@ -22,11 +22,14 @@ A modern, bilingual developer portfolio created for **Yasser Oussahel**, a Full-
 
 ## Verified projects
 
-1. [AgencyFlow](https://github.com/yasser-dev-code/AgencyFlow) — React, Node.js, Express, PostgreSQL, Prisma
-2. [Maison Gourmet CMS](https://github.com/yasser-dev-code/small-business-website-cms) — React, Express, MongoDB, Mongoose
-3. [RankPilot](https://github.com/yasser-dev-code/rankpilot-seo-auditor) — Python, Django, SQLite
-4. [ClientFlow](https://github.com/yasser-dev-code/ClientFlow) — PHP, Laravel, MySQL, Blade
-5. [Banque-En-Ligne](https://github.com/yasser-dev-code/Banque-En-Ligne) — Java, Swing, MVC, OOP
+1. [DocuMind](https://github.com/yasser-dev-code/DocuMind) — Python, FastAPI, RAG, Ollama, FAISS
+2. [DataPilot](https://github.com/yasser-dev-code/DataPilot) — Python, Streamlit, Pandas, scikit-learn, Plotly
+3. [TalentAI](https://github.com/yasser-dev-code/TalentAI) — Python, Django, NLP, scikit-learn, Bootstrap
+4. [AgencyFlow](https://github.com/yasser-dev-code/AgencyFlow) — React, Node.js, Express, PostgreSQL, Prisma
+5. [Maison Gourmet CMS](https://github.com/yasser-dev-code/small-business-website-cms) — React, Express, MongoDB, Mongoose
+6. [RankPilot](https://github.com/yasser-dev-code/rankpilot-seo-auditor) — Python, Django, SQLite
+7. [ClientFlow](https://github.com/yasser-dev-code/ClientFlow) — PHP, Laravel, MySQL, Blade
+8. [Banque-En-Ligne](https://github.com/yasser-dev-code/Banque-En-Ligne) — Java, Swing, MVC, OOP
 
 Project information is stored in [`js/projects.js`](js/projects.js), so the cards remain available without GitHub API access or visitor authentication.
 
@@ -100,7 +103,7 @@ The expected URL is <https://yasser-dev-code.github.io/Portfolio/>.
 
 ## Quality checks
 
-The project is checked for JavaScript syntax, UTF-8 encoding, translation coverage, unique HTML IDs, valid internal anchors, file references, CSS brace balance, project count, CV file signatures, and static HTTP responses. Browser-generated screenshots are intentionally omitted because browser automation was unavailable; no fake preview image is included.
+The project is checked for JavaScript syntax, UTF-8 encoding, translation coverage, unique HTML IDs, valid internal anchors, file references, CSS brace balance, project count, CV file signatures, static HTTP responses, and responsive breakpoint coverage.
 
 ## Author
 
